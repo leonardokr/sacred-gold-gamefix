@@ -1,7 +1,8 @@
 bin/
 *.obj
-*.dll
+*.lib
+*.exp
 *.log
 *.ini
 !sacred_gamefix.ini
-
+!sacred-gamefix.dll
